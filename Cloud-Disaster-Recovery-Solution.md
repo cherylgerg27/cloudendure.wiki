@@ -1,0 +1,1 @@
+If you want an automated  then CloudEndure is the best place for you to getting it. It guarantees uninterrupted business using disaster recovery solution for virtual, physical, hybrid and cloud –based workloads. Its one-touch recovery solution use block level continuous replication, automated machine conversion and application stack orchestration to ensure RTO and near-zero RPO. 
